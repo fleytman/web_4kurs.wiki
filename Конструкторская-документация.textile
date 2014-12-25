@@ -10,7 +10,7 @@ virtualenv(опционально) - https://pypi.python.org/pypi/virtualenv
 
 Чтобы установить нужные пакеты для запуска вебприложения следует выполнить команду:
 <pre><code>
-</code></pre>pip install -r requirements.txt
+</pre>pip install -r requirements.txt</code>
 
 Если используется virtualenv, то для Linux:
 
